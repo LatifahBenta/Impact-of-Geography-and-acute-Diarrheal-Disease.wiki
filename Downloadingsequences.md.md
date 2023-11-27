@@ -13,3 +13,16 @@ echo "Downloaded"
 done
 
 ```
+A code that we thought failed to work for our miniproject is 
+```
+wget https://www.ncbi.nlm.nih.gov/bioproject/PRJNA564397
+
+```
+This code downloaded a file that did not contain the sequences but just metadata
+
+We used the command
+
+```
+rm -rf PRJNA564397
+
+```
