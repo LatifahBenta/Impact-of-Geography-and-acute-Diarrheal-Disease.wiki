@@ -26,5 +26,13 @@ conda create -n bwa bwa
 
 ```
 conda create -n prodigal prodigal 
+``` 
+7. **CD-HIT** -Clusters and compares protein or nucleotide sequences, Was installled using conda;
 ```
-7.**USEARCH** - 
+conda create -n cd-hit cd-hit
+```
+8. **DIAMOND** - It's a sequence aligner for protein and translated DNA searches, designed for high performance analysis of big sequence data.It was used here for gene catalogs annotation.
+
+```
+conda create -n diamond diamond
+```
