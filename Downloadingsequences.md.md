@@ -20,7 +20,7 @@ wget https://www.ncbi.nlm.nih.gov/bioproject/PRJNA564397
 ```
 This code downloaded a file that did not contain the sequences but just metadata
 
-We used the command
+We used the command to remove the file we had downloaded
 
 ```
 rm -rf PRJNA564397
