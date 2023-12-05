@@ -19,6 +19,16 @@ The following codes were used to run Metaphlan2 once in the Metaphlan environmen
 metaphlan2 metagenome.fastq SRR10084762_1.fastq >file 0.txt
 
 ```
-This code could not work as all the flags necessary to run Metaphlan2 had not been included in the line of code
+This code could not work as all the flags necessary to run Metaphlan2 had not been included in the line of code.
+
+To find the correct usage and flags used to run Metaphlan we used the following  line of code
+
+```
+Metaphlan -h
+
+```
+This helped us to modify our line of code to 
+
+ 
 
 
