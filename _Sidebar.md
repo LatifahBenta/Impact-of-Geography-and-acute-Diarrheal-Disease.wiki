@@ -28,7 +28,27 @@ Metaphlan -h
 
 ```
 This helped us to modify our line of code to 
+```
+metaphlan fastqs/SRR10084755_1.fastq --nproc 18 --force_download --input_type fastq > profiled_metagenome.txt
+ 
+```
+This gave us the following error
 
+```
+Downloading MetaPhlAn database
+Please note due to the size this might take a few minutes
+
+\Downloading and uncompressing indexes
+
+File /home/administrator/miniconda3/envs/Metaphlan/lib/python3.10/site-packages/metaphlan/metaphlan_databases/mpa_vOct22_CHOCOPhlAnSGB_202212_bt2.tar already present!
+
+Downloading http://cmprod1.cibio.unitn.it/biobakery4/metaphlan_databases/bowtie2_indexes/mpa_vOct22_CHOCOPhlAnSGB_202212_bt2.md5
+Downloading file of size: 0.00 MB
+MD5 checksums do not correspond! If this happens again, you should remove the database files and rerun MetaPhlAn so they are re-downloaded
+ ```
+This meant that there was an issue in downloading the databases that Metaphlan would use to check our data against for taxanomic assignments.
+
+This could have been brought about by network issues.
  
 
 
