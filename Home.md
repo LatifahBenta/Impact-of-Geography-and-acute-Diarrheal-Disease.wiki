@@ -1,1 +1,1 @@
-Welcome to the Miniproject-Metagenomics wiki!
+Welcome to our Miniproject-Metagenomics wiki!
